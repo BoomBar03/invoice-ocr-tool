@@ -1,0 +1,34 @@
+[
+  {
+    "invoice_number": "UNKNOWNN",
+    "date": "UNKNOWN",
+    "subtotal": 270.0,
+    "tax": 0.0,
+    "total": 1455.0,
+    "valid_total": false
+  },
+  {
+    "invoice_number": "UNKNOWNN",
+    "date": "UNKNOWN",
+    "subtotal": 1200.0,
+    "tax": 0.0,
+    "total": 850.0,
+    "valid_total": false
+  },
+  {
+    "invoice_number": "INV-1001",
+    "date": "2025-07-09",
+    "subtotal": 495.0,
+    "tax": 0.0,
+    "total": 15.0,
+    "valid_total": false
+  },
+  {
+    "invoice_number": "INV-1002",
+    "date": "2025-07-09",
+    "subtotal": 1350.0,
+    "tax": 0.0,
+    "total": 350.0,
+    "valid_total": false
+  }
+]
